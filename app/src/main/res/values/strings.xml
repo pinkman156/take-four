@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">Take Four</string>
+    <string name="brand_wordmark">TAKE FOUR</string>
+    <string name="appearance_settings_cd">Appearance and settings</string>
+    <string name="search_cd">Search songs</string>
+    <string name="add_song_cd">Add or import song</string>
+    <string name="setlist_heading">SETLIST</string>
+    <string name="bpm_label">BPM</string>
+    <string name="open_chords">Open chords</string>
+    <string name="nav_songs">Songs</string>
+    <string name="nav_tuner">Tuner</string>
+    <string name="nav_record">Record</string>
+    <string name="nav_click">Click</string>
+    <string name="nav_riffs">Riffs</string>
+    <string name="back_cd">Navigate back</string>
+    <string name="more_options_cd">Performance options</string>
+    <string name="auto_scroll">Auto-scroll</string>
+    <string name="next_song_label">NEXT</string>
+    <string name="mic_permission_needed">Microphone permission is required for live tuning and recording.</string>
+    <string name="record_background_note">Recordings pause and finalize automatically if you leave the app.</string>
+</resources>
